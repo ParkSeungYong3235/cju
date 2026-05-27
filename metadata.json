@@ -1,0 +1,6 @@
+{
+  "name": "Cheongju University",
+  "description": "An interactive, beautifully responsive student portal for Cheongju University with comprehensive guides, admissions eligibility calculator, academic departments handbook, and interactive virtual campus tour.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
